@@ -1,0 +1,49 @@
+Equality Explorer – Jogok és törvényi egyenlőség (WBL 2026)
+
+A javítócsomag egyetlen fájlt tartalmaz:
+  equality-explorer/scripts/update_data.py
+
+A meglévő frontend dinamikusan olvassa a data.json indikátorlistáját,
+ezért a kategória és az új mutatók megjelenítéséhez nem kell módosítani
+a src/main.js fájlt.
+
+Telepítés:
+1. Készíts biztonsági másolatot a projekt jelenlegi
+   scripts/update_data.py fájljáról.
+2. Csomagold ki a ZIP-et a projekt gyökérmappájába.
+3. Engedélyezd a scripts/update_data.py felülírását.
+4. A projekt gyökérmappájában futtasd:
+      py scripts/update_data.py
+5. Ha a frissítés sikeres, a script frissíti a data/data.json és
+   public/data/data.json fájlokat is.
+6. Indítsd újra a fejlesztői szervert, majd frissítsd az oldalt.
+
+Új mutatók (mind 0–100 pont, World Bank WBL 2026):
+- Összesített jogi keretrendszer-index
+- Támogató keretrendszer-index
+- Jogérvényesítés szakértői megítélése
+- Biztonság és erőszak elleni védelem
+- Mobilitás és állampolgárság
+- Munkavállalás
+- Bérezés és egyenlő díjazás
+- Házasság és családjog
+- Szülőség és gyermekvállalás
+- Gyermekgondozás
+- Vállalkozás
+- Vagyoni és öröklési jogok
+- Nyugdíj
+
+Az updater a World Bank Indicators API 14-es (Gender Statistics) forrásából
+kéri le az adatokat. A hiányzó értékeket nem becsüli meg. Sikertelen
+indikátorlekérés esetén a korábbi megfigyelések megmaradnak.
+
+Módszertani megjegyzés:
+A WBL a nők gazdasági lehetőségeit befolyásoló jogi kereteket, támogató
+intézményeket és a jogérvényesítés szakértői megítélését vizsgálja.
+Nem a nemek közötti egyenlőség minden jogterületének teljes körű mérése.
+A 2026-os kiadás adatai 2025. október 1-jei adatállapotot tükröznek.
+
+Teszt:
+A Python-szintaxis ellenőrzése sikeres. A WBL-adaptert 13 indikátorkódra,
+mock API-válaszokkal teszteltem; a meglévő megfigyelések megőrzése is
+ellenőrzött. A tényleges letöltést a saját gépen kell futtatni.

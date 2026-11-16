@@ -1,0 +1,24 @@
+Equality Explorer – foglalkoztatási mutatóválasztó javítása
+
+A ZIP egyetlen fájlt tartalmaz: equality-explorer/src/main.js
+
+Telepítés:
+1. Készíts biztonsági másolatot a jelenlegi src/main.js fájlról.
+2. Csomagold ki a ZIP-et a projekt gyökérmappájába.
+3. Engedélyezd a src/main.js felülírását.
+4. A data/data.json, public/data/data.json, CSS és minden más fájl maradjon változatlan.
+5. Indítsd újra: npm.cmd run dev
+
+Módosítások:
+- A térkép és az idősor mutatóválasztójában egyetlen foglalkoztatási bejegyzés látható:
+  „Foglalkoztatási ráta nemek szerint”.
+- A korábbi női, férfi és különbség választóelemek eltűnnek a kiválasztóból.
+- A térkép színezése a női és férfi foglalkoztatási ráta különbségét mutatja (nők − férfiak), százalékpontban.
+- Az országadatlap közös grafikonján továbbra is két külön vonal jelenik meg: nők és férfiak.
+- A két nem külön adatpontjai és forrásmegjelölései megmaradnak.
+- Az idősorok fül is közös, kétvonalas grafikont használ ehhez a mutatóhoz.
+- A data.json és az adatfrissítő szkript nem módosul.
+
+Ellenőrzés:
+- Node.js szintaktikai ellenőrzés sikeres.
+- A teljes Vite build ebben a környezetben nem futott le, mert a csomagolt vite futtatható fájl jogosultsági hibát adott.

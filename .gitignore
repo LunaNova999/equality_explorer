@@ -1,0 +1,30 @@
+
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.vscode/
+
+# Nagy, generált térképállomány
+public/data/countries-50m.json
+
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.vscode/
+
+# Nagy, generált térképállomány
+public/data/countries-50m.json

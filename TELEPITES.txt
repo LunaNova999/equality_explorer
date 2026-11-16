@@ -1,0 +1,15 @@
+EQUALITY EXPLORER – KATEGÓRIA SZERINTI MUTATÓSZŰRÉS JAVÍTÁSA
+
+A javítás az explore nézet MUTATÓ legördülő listáját szűri a kiválasztott KATEGÓRIA alapján.
+
+Telepítés:
+1. Csomagold ki ezt a ZIP-et.
+2. Másold a benne lévő equality-explorer/src/main.js fájlt a projekted azonos útvonalú fájlja fölé.
+3. Indítsd újra a fejlesztői szervert: npm run dev
+
+Működés:
+- „Összes kategória” esetén minden mutató látható.
+- Konkrét kategória kiválasztásakor csak az adott kategóriához tartozó mutatók jelennek meg.
+- Ha az aktuális mutató nem tartozik az új kategóriához, automatikusan az adott kategória első mutatója lesz kiválasztva.
+
+A javítás kizárólag a src/main.js fájlt módosítja; az adatfájlokat és az adatfrissítő szkriptet nem érinti.

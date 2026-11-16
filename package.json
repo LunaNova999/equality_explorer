@@ -1,0 +1,24 @@
+{
+  "name": "equality-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/prepare-map.mjs && vite --host 0.0.0.0",
+    "build": "node scripts/prepare-map.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "update-data": "python scripts/update_data.py"
+  },
+  "dependencies": {
+    "d3": "^7.9.2",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

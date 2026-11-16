@@ -1,0 +1,21 @@
+Equality Explorer – oktatási nemi összehasonlítás javítócsomag
+
+Ez a javítócsomag az előző egyesített verzióra épül, és megtartja:
+- a kategória szerinti mutatószűrést;
+- az összes grafikon adatpontjainál megjelenő pontos értékeket;
+- az oktatási mutatók Eurostat-adatfrissítését.
+
+Új módosítás:
+- Oktatás / Felsőfokú végzettség nemek szerint: külön női és férfi idősor.
+- Oktatás / Korai iskolaelhagyás nemek szerint: külön női és férfi idősor.
+- Mindkét grafikonon a női vonal lila, a férfi vonal rózsaszín; minden adatpont mellett megjelenik a pontos százalékos érték.
+- A térkép a női és férfi érték különbségét (nők − férfiak) jeleníti meg.
+- Az oktatási mutatók nemenkénti adatai az Eurostat F és M dimenziójából származnak; nincs átlagolás vagy becslés.
+
+Telepítés:
+1. Csomagold ki a ZIP tartalmát a projekt gyökérmappájába.
+2. Engedélyezd a fájlok felülírását.
+3. Indítsd újra a fejlesztői szervert:
+   npm.cmd run dev
+
+Az update_data.py is benne maradt, így az előző adatfrissítési funkciók nem vesznek el.

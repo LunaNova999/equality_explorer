@@ -1,0 +1,21 @@
+Equality Explorer – foglalkoztatási ráta integráció
+
+Új Eurostat-adatsorok:
+- employment_rate_female: nők foglalkoztatási rátája
+- employment_rate_male: férfiak foglalkoztatási rátája
+- employment_gap: nők rátája mínusz férfiak rátája, százalékpontban
+
+Forrás: Eurostat lfsi_emp_a
+Szűrés: freq=A, indic_em=EMP_LFS, age=Y20-64, unit=PC_POP
+A nemek szerinti adatok külön API-lekérésből érkeznek. A különbség csak azokon az ország/év párokon készül el, ahol mindkét nem adata elérhető.
+A forrásból hiányzó adatot a frissítő nem becsüli meg.
+
+Módosított fájlok:
+- scripts/update_data.py
+- data/data.json
+- public/data/data.json
+- .github/workflows/update-data.yml
+- README.md
+
+Megjegyzés:
+A data.json két példányát a frissítő mostantól együtt írja, mert a Vite a public/data/data.json fájlt teszi elérhetővé a böngészőben.

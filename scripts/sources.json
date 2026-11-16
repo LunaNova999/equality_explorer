@@ -1,0 +1,8 @@
+{
+  "csvSources": [
+    {"name":"Eurostat CSV export","provider":"Eurostat","indicator":"gender_pay_gap","urlEnv":"EUROSTAT_GPG_CSV_URL","geoColumn":"geo","yearColumn":"year","valueColumn":"value","unit":"%","definitionId":"eurostat-gpg-configured","license":"Eurostat reuse policy"},
+    {"name":"EIGE indicator export","provider":"EIGE","indicator":"gei","urlEnv":"EIGE_GEI_CSV_URL","geoColumn":"geo","yearColumn":"year","valueColumn":"value","unit":"points","definitionId":"eige-gei-configured","license":"EIGE terms of use"},
+    {"name":"ILOSTAT CSV export","provider":"ILOSTAT","indicator":"employment_rate","urlEnv":"ILOSTAT_EMPLOYMENT_CSV_URL","geoColumn":"geo","yearColumn":"year","valueColumn":"value","unit":"%","definitionId":"ilostat-employment-configured","license":"ILOSTAT terms of use"},
+    {"name":"World Bank WBL CSV export","provider":"World Bank WBL","indicator":"legal_framework","urlEnv":"WBL_CSV_URL","geoColumn":"geo","yearColumn":"year","valueColumn":"value","unit":"points","definitionId":"world-bank-wbl-configured","license":"World Bank terms of use"}
+  ]
+}
